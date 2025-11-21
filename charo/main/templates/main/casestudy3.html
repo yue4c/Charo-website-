@@ -1,0 +1,93 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study 3 — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}" class="active">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- CASE STUDY CONTENT -->
+  <section class="case-page">
+
+    <a href="{% url 'casestudy' %}" class="back-arrow">&#8592;</a>
+
+    <h2>Case Study 3: Diabetes Mismanagement Due to Low Health Literacy</h2>
+
+    <div class="case-details">
+      <p><strong>Background:</strong> Diabetes is increasingly prevalent in Bhutan, but awareness of proper diet and lifestyle management remains low among the elderly in rural communities.</p>
+
+      <p><strong>Problem:</strong> Pema, a 70-year-old from Sangacholing Gewog, continued consuming salty, oily food and had irregular medication intake, worsening his diabetes symptoms.</p>
+
+      <p><strong>Intervention:</strong> He attended a health education session on nutrition and exercise, followed by one-on-one counseling with a community health worker.</p>
+
+      <p><strong>Outcome:</strong> Within six months, Pema reduced salt and oil intake, adopted regular walking, and achieved better glucose control.</p>
+
+      <p><strong>Implication:</strong> Tailored health education, combined with counseling, can significantly improve chronic disease management among elderly individuals with low health literacy.</p>
+
+      <p><em>Reference:</em> Dorji, N. (2018). 
+        <a href="https://www.researchgate.net/" target="_blank">Qualitative Inquiry into Quality of Life among Older Adults in Bhutan.</a>
+      </p>
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

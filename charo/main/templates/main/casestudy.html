@@ -1,0 +1,118 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Case Study Support — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}" class="active">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- CASE STUDY SECTION -->
+  <section class="case-section">
+    <div class="case-container">
+
+      <!-- Back arrow -->
+      <a href="{% url 'services' %}" class="back-arrow">&#8592;</a>
+
+      <div class="case-header">
+        <h2>Case Study Support</h2>
+      </div>
+
+      <p class="case-desc">
+        Real stories showing challenges and solutions in elder care used for learning,
+        awareness, and planning support.
+      </p>
+
+      <a href="#" class="case-btn">View Case Studies &#9654;</a>
+    </div>
+
+    <!-- CASE STUDY LIST BOX -->
+    <div id="caseList" class="case-list-box">
+      <div class="close-arrow">&#8592;</div>
+
+      <div class="case-item"><a href="{% url 'casestudy1' %}">Case Study 1</a></div>
+      <div class="case-item"><a href="{% url 'casestudy2' %}">Case Study 2</a></div>
+      <div class="case-item"><a href="{% url 'casestudy3' %}">Case Study 3</a></div>
+
+      {% comment %}
+      Only include Case Study 3 if you have the file
+      {% endcomment %}
+      <!-- <div class="case-item"><a href="{% url 'casestudy3' %}">Case Study 3</a></div> -->
+    </div>
+  </section>
+
+  <!-- JS LOGIC -->
+  <script>
+    const caseBtn = document.querySelector(".case-btn");
+    const caseBox = document.getElementById("caseList");
+    const closeArrow = document.querySelector(".close-arrow");
+
+    caseBtn.addEventListener("click", function (e) {
+      e.preventDefault();
+      caseBox.classList.toggle("show");
+    });
+
+    closeArrow.addEventListener("click", function () {
+      caseBox.classList.remove("show");
+    });
+  </script>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caring Hearts — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}" class="active">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <div class="checkup-container">
+
+    <img src="{% static 'main/images/eldercheckup.png' %}" alt="Elder Check-up" class="service-image">
+
+    <h1>Free Health Check-up</h1>
+
+    <p>
+      We offer free health check-ups for elders, including 
+      <b>blood pressure</b>, <b>sugar monitoring</b>, 
+      and <b>basic screenings</b> to promote wellbeing and early detection.
+    </p>
+
+    <div class="icon-row">
+      <img src="{% static 'main/images/blood-pressure.png' %}" alt="Blood Pressure Icon">
+      <img src="{% static 'main/images/hc1.png' %}" alt="Health Check Icon 1">
+      <img src="{% static 'main/images/hc2.png' %}" alt="Health Check Icon 2">
+    </div>
+
+    <a href="{% url 'serviceform' %}">
+      <button class="book-btn">Book Service</button>
+    </a>
+
+    <a href="{% url 'services' %}" class="back-link">← Back to Services</a>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

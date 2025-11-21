@@ -1,0 +1,94 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mental Health Counseling — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- MENTAL HEALTH COUNSELING SECTION -->
+  <section class="service-page mental-health">
+
+    <a href="{% url 'services' %}" class="back-arrow">&#8592;</a>
+
+    <h2>Mental Health Counseling</h2>
+
+    <img src="{% static 'main/images/chair1.png' %}" alt="Counseling Icon" class="header-icon">
+
+    <p class="service-desc">
+      Confidential counseling and emotional support to help elders manage 
+      <b>stress, anxiety, depression, grief, and loneliness.</b>
+    </p>
+
+    <div class="service-images">
+      <img src="{% static 'main/images/chair2.png' %}" alt="Counseling Session Illustration">
+      <img src="{% static 'main/images/bird3.png' %}" alt="Mental Wellness Illustration">
+      <img src="{% static 'main/images/angry4.png' %}" alt="Elder Emotional Support Illustration">
+    </div>
+
+    <a href="{% url 'serviceform' %}" class="book-btn">Book Service</a>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

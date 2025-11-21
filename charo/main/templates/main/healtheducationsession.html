@@ -1,0 +1,104 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caring Hearts — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}" class="active">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HEALTH EDUCATION SECTION -->
+  <section class="health-section">
+    <div class="health-container">
+
+      <a href="{% url 'services' %}" class="back-link">← Back to Services</a>
+
+      <h2>Health Education Sessions</h2>
+
+      <p class="short-lessons">Short lessons on:</p>
+
+      <div class="lesson-grid">
+
+        <div class="lesson-box">
+          <h3>Nutrition</h3>
+          <img src="{% static 'main/images/nutrition.png' %}" alt="Nutrition icon">
+        </div>
+
+        <div class="lesson-box">
+          <h3>Light Exercise</h3>
+          <img src="{% static 'main/images/exercise.png' %}" alt="Exercise icon">
+        </div>
+
+        <div class="lesson-box">
+          <h3>Hygiene</h3>
+          <img src="{% static 'main/images/hygiene.webp' %}" alt="Hygiene icon">
+        </div>
+
+        <div class="lesson-box">
+          <h3>Preventive Care</h3>
+          <img src="{% static 'main/images/preventive.png' %}" alt="Preventive care icon">
+        </div>
+
+      </div>
+
+      <a href="{% url 'serviceform' %}" class="book-btn">Book Service</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

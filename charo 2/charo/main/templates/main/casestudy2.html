@@ -1,0 +1,93 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study 2 — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}" class="active">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- CASE STUDY CONTENT -->
+  <section class="case-page">
+
+    <a href="{% url 'casestudy' %}" class="back-arrow">&#8592;</a>
+
+    <h2>Case Study 2: Social Isolation Among Elderly Women</h2>
+
+    <div class="case-details">
+      <p><strong>Background:</strong> Social isolation is common among elderly women in rural Bhutan due to migration of family members and lack of community engagement.</p>
+
+      <p><strong>Problem:</strong> Aum Deki, a 72-year-old from Norbugang Gewog, lived alone after her children moved to the city. She felt emotionally detached and experienced declining mental health.</p>
+
+      <p><strong>Intervention:</strong> Through a volunteer-led community circle, Aum Deki participated in weekly storytelling sessions, group walks, and traditional song gatherings.</p>
+
+      <p><strong>Outcome:</strong> Within two months, she showed improved mood, sleep, and confidence to interact with neighbors again.</p>
+
+      <p><strong>Implication:</strong> Strengthening community-based support and social programs can help reduce loneliness among older women in rural Bhutan.</p>
+
+      <p><em>Reference:</em> Dorji, N. (2018).
+        <a href="https://www.researchgate.net/" target="_blank">Qualitative Inquiry into Quality of Life among Older Adults in Bhutan.</a>
+      </p>
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

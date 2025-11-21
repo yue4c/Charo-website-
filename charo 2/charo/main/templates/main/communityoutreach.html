@@ -1,0 +1,102 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community & Outreach — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}" class="active">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- COMMUNITY PROGRAM SECTION -->
+  <section class="community-program">
+    <div class="program-container">
+
+      <!-- Back Arrow -->
+      <div class="back-btn">
+        <a href="{% url 'services' %}">&#8592;</a>
+      </div>
+
+      <!-- Title and Text -->
+      <div class="program-content">
+
+        <div class="title-area">
+          <h2>Community & Outreach Program</h2>
+        </div>
+
+        <p class="program-text">
+          Regular social visits, cultural events, and volunteer check-ins to reduce loneliness
+          and strengthen community bonds.
+        </p>
+
+        <!-- Images Row -->
+        <div class="program-graphics">
+          <img src="{% static 'main/images/community-icon.png' %}" alt="Community Icon" class="graphic-icon">
+          <img src="{% static 'main/images/culture-icon.png' %}" alt="Cultural Icons" class="graphic-main">
+          <img src="{% static 'main/images/handshake-icon.png' %}" alt="Handshake Icon" class="graphic-icon">
+        </div>
+
+        <a href="{% url 'volunteerform' %}" class="register-btn">Volunteer Registration Form</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

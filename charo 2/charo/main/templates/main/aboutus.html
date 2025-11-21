@@ -1,0 +1,112 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}" class="active">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section">
+    <div class="about-content">
+
+      <!-- LEFT TEXT AREA -->
+      <div class="about-text">
+        <h2>WHAT IS CHA་རོ།?</h2>
+
+        <p>
+          Charo is a digital platform developed to bridge elders and families in Samtse with
+          RSSC headquarters in Thimphu, helping reduce isolation and ensuring dignity
+          through ICT-based support.
+        </p>
+
+        <h3>Mission & Vision</h3>
+        <ul>
+          <li>To provide simple, accessible, and inclusive digital support for elders and their families.</li>
+          <li>A compassionate Bhutan where elders live with dignity, care, and connection.</li>
+        </ul>
+
+        <h3>Why Samtse?</h3>
+        <p>
+          Samtse has one of the largest elderly populations in Bhutan. Many elders face loneliness and limited access to
+          services when their children are away. This platform serves as a bridge between RSSC headquarters in Thimphu
+          and elders in Samtse, ensuring timely care, awareness, and community connection.
+        </p>
+
+        <!-- TEAM LINK -->
+        <p class="member-link">
+          <a href="{% url 'team' %}">👉 Check out our Members here!!!!</a>
+        </p>
+
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="about-logo">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+  <script src="{% static 'main/script.js' %}"></script>
+
+</body>
+</html>

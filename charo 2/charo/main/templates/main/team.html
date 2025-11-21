@@ -1,0 +1,122 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caring Hearts — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}" >Home</a>
+        <a href="{% url 'aboutus' %}"class="active">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- TEAM MEMBERS SECTION -->
+  <section class="members">
+    <h2>Team Members of Cha་རོ།</h2>
+
+    <div class="member">
+      <img src="{% static 'main/images/tp.jpg' %}" alt="Tenzin Phuntsho">
+      <div>
+        <h3>Tenzin Phuntsho</h3>
+        <p class="role">Project Manager</p>
+        <p>Coordinates project, assigns tasks, ensures deadlines are met, and oversees progress.</p>
+        <p><b>Email:</b> tphuntsho09@charo.bt</p>
+      </div>
+    </div>
+
+    <div class="member">
+      <img src="{% static 'main/images/yue.jpg' %}" alt="Yuepel">
+      <div>
+        <h3>Yuepel</h3>
+        <p class="role">Web Designer</p>
+        <p>Designs layout, color schemes, and ensures usability for elder care services.</p>
+        <p><b>Email:</b> tweety09@charo.bt</p>
+      </div>
+    </div>
+
+    <div class="member">
+      <img src="{% static 'main/images/ky.jpg' %}" alt="Kinley Yangden">
+      <div>
+        <h3>Kinley Yangden</h3>
+        <p class="role">Content Developer</p>
+        <p>Writes team bios, descriptions, and updates that reflect the mission and values.</p>
+        <p><b>Email:</b> kyangden09@charo.bt</p>
+      </div>
+    </div>
+
+    <div class="member">
+      <img src="{% static 'main/images/pz.jpg' %}" alt="Pema Zangmo">
+      <div>
+        <h3>Pema Zangmo</h3>
+        <p class="role">Technical Developer</p>
+        <p>Handles prototype setup, navigation, and ensures interactive forms function properly.</p>
+        <p><b>Email:</b> pzangmo09@charo.bt</p>
+      </div>
+    </div>
+
+    <div class="member">
+      <img src="{% static 'main/images/uz.jpg' %}" alt="Ugyen Zangmo">
+      <div>
+        <h3>Ugyen Zangmo</h3>
+        <p class="role">Community Coordinator</p>
+        <p>Manages feedback, outreach, and ensures cultural and social values are reflected.</p>
+        <p><b>Email:</b> uzangmo09@charo.bt</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

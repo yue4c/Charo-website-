@@ -1,0 +1,91 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study 1 — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}" class="active">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CASE STUDY CONTENT -->
+  <section class="case-page">
+
+    <a href="{% url 'casestudy' %}" class="back-arrow">&#8592;</a>
+
+    <h2>Case Study 1: Undiagnosed Hypertension in Rural Samtse</h2>
+
+    <div class="case-details">
+      <p><strong>Background:</strong> Hypertension is a rising health concern among the elderly in Bhutan, yet many older adults in rural areas do not receive regular check-ups.</p>
+
+      <p><strong>Problem:</strong> Dorji, a 74-year-old farmer from Tading Gewog, often experienced dizziness but considered it a normal part of ageing. He had never undergone a formal health screening.</p>
+
+      <p><strong>Intervention:</strong> During a free health camp organized by a community outreach program, Dorji’s blood pressure was checked and found to be very high. He was referred to the Basic Health Unit (BHU) and enrolled in a follow-up counseling program.</p>
+
+      <p><strong>Outcome:</strong> With lifestyle adjustments and medication adherence, Dorji’s condition stabilized within three months.</p>
+
+      <p><strong>Implication:</strong> Regular, community-based screenings can detect silent illnesses early and prevent severe complications in elderly populations.</p>
+
+      <p><em>Source:</em> Ministry of Health, Bhutan. 
+        <a href="https://moh.gov.bt/" target="_blank">Manual for Integrated Community-Based Screening for Elderly People in Bhutan (2020)</a>.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+
+    <div class="footer-grid">
+      <div>
+        <p>
+          • <a href="{% url 'index' %}">Home</a><br>
+          • <a href="{% url 'aboutus' %}">About Us</a><br>
+          • <a href="{% url 'volunteerform' %}">Volunteer</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          • <a href="{% url 'awareness' %}">Awareness</a><br>
+          • <a href="{% url 'services' %}">Services</a><br>
+          • <a href="{% url 'faq' %}">FAQ</a>
+        </p>
+      </div>
+
+      <div>
+        <p>
+          📞 Contact<br>
+          RSSC HQ: Thimphu<br>
+          <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>

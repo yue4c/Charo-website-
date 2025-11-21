@@ -1,0 +1,246 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Health Service Booking Form — Cha་རོ།</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+
+  <style>
+    a, b { text-decoration: none; }
+
+    .form-section {
+      padding: 40px;
+      text-align: center;
+      max-width: 700px;
+      margin: 50px auto;
+      background-color: #faf7fc;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    form {
+      text-align: left;
+      margin-top: 20px;
+    }
+
+    label {
+      display: inline-block;
+      width: 200px;
+      font-weight: 500;
+      margin-top: 10px;
+    }
+
+    input[type="text"], input[type="number"], input[type="email"], 
+    input[type="date"], input[type="time"] {
+      width: 60%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .submit-btn {
+      background-color: #7b59b5;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    .submit-btn:hover { background-color: #5a3b8d; }
+
+    /* Popup */
+    .popup-overlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    .popup-box {
+      background: white;
+      border-radius: 15px;
+      padding: 30px 40px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+      max-width: 400px;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    .popup-logo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(123, 89, 181, 0.5);
+    }
+
+    .ok-btn {
+      background-color: #7b59b5;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+
+      <a href="{% url 'index' %}">
+        <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="logo">
+      </a>
+
+      <nav class="nav">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutus' %}">About Us</a>
+        <a href="{% url 'awareness' %}">Awareness</a>
+        <a href="{% url 'services' %}">Services</a>
+        <a href="{% url 'faq' %}">FAQ</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- FORM SECTION -->
+  <section class="form-section">
+    <h1>Service Booking Form</h1>
+    <p>RSSC HQ: Thimphu | charo25@gmail.com</p>
+    <p class="form-note">Please fill in the details below to book a service for elders.</p>
+
+    <form id="bookingForm">
+
+      <h3>Patient Information</h3>
+
+      <label>Name:</label><input type="text" id="name" required><br>
+      <label>Age:</label><input type="number" id="age" required><br>
+      <label>Citizenship ID:</label><input type="text" id="cid" maxlength="11" required><br>
+
+      <label>Gender:</label>
+      <input type="radio" name="gender" value="Male" required> Male
+      <input type="radio" name="gender" value="Female"> Female
+      <input type="radio" name="gender" value="Other"> Other<br>
+
+      <label>Address:</label><input type="text" id="address" required><br>
+      <label>Phone:</label><input type="text" id="phone" maxlength="8" required><br>
+      <label>Email of Guardian (optional):</label><input type="email" id="email"><br>
+
+      <h3>Service Details</h3>
+
+      <label>Type of Service:</label>
+      <input type="checkbox" name="service" value="Health Check-up"> Health Check-up
+      <input type="checkbox" name="service" value="Counselling"> Counselling
+      <input type="checkbox" name="service" value="Education Program"> Education Program<br>
+
+      <label>Preferred Date:</label><input type="date" id="date" required><br>
+      <label>Preferred Time:</label><input type="time" id="time" required><br>
+
+      <h3>Emergency Contact</h3>
+
+      <label>Name:</label><input type="text" id="emergencyName" required><br>
+      <label>Phone:</label><input type="text" id="emergencyPhone" maxlength="8" required><br>
+
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+
+    <p class="notice">
+      We will contact you through the details you provided.<br>
+      For inquiries: <a href="mailto:charo25@gmail.com">charo25@gmail.com</a>
+    </p>
+  </section>
+
+
+  <!-- POPUP -->
+  <div class="popup-overlay" id="popup">
+    <div class="popup-box">
+      <img src="{% static 'main/images/charologo.jpg' %}" alt="Cha Logo" class="popup-logo">
+      <p>Your health service booking form has been submitted successfully.<br>
+      Our team will contact you shortly to confirm your appointment.</p>
+      <button class="ok-btn" onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+
+  <!-- VALIDATION SCRIPT -->
+  <script>
+    const form = document.getElementById("bookingForm");
+    const popup = document.getElementById("popup");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      // Age validation
+      const age = parseInt(document.getElementById("age").value);
+      if (age < 60) {
+        alert("⚠️ The elder must be at least 60 years old to book a service.");
+        return;
+      }
+
+      // CID validation
+      const cid = document.getElementById("cid").value.trim();
+      if (!/^\d{11}$/.test(cid)) {
+        alert("⚠️ Citizenship ID must be exactly 11 digits.");
+        return;
+      }
+
+      // Phone validation
+      const phone = document.getElementById("phone").value.trim();
+      if (!/^\d{8}$/.test(phone)) {
+        alert("⚠️ Phone number must be 8 digits.");
+        return;
+      }
+
+      // Emergency phone validation
+      const ePhone = document.getElementById("emergencyPhone").value.trim();
+      if (!/^\d{8}$/.test(ePhone)) {
+        alert("⚠️ Emergency phone number must be 8 digits.");
+        return;
+      }
+
+      // Guardian email validation (optional)
+      const email = document.getElementById("email").value.trim();
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        alert("⚠️ Please enter a valid email address.");
+        return;
+      }
+
+      popup.style.display = "flex";
+      form.reset();
+    });
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><b>Caring Hearts: Providing Love, Dignity, and Care for our Elders</b></p>
+    <p>© 2025 Cha་རོ། — All rights reserved</p>
+  </footer>
+
+</body>
+</html>
